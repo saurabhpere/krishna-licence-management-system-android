@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Krishna Licence</string>
+    
+    <!-- Security messages -->
+    <string name="security_error_invalid_input">Invalid input detected. Please check your data and try again.</string>
+    <string name="security_error_token_expired">Your session has expired. Please log in again.</string>
+    <string name="security_error_network">Network security error. Please check your connection.</string>
+    <string name="security_warning_root_detected">Security warning: Root access detected on this device.</string>
+    <string name="security_warning_emulator">Security warning: Running on emulator is not recommended.</string>
+    <string name="security_error_native_library">Failed to load security library. Please restart the app.</string>
+    <string name="security_error_environment">Security environment validation failed.</string>
+</resources>
+
